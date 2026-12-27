@@ -38,3 +38,9 @@ The signing keys are not in this repository. To sign a release build, put your o
 - `ui/` has the screens. `ui/Theme.kt` holds the dark and light looks (calls are always dark). The app is a pop-up (`Popup.kt`) that closes when it is left; Android starts the services in `call/` and `ChatListener` by itself.
 
 The font is Rubik, under the Open Font License (`Rubik-OFL.txt`).
+
+## License
+
+[MIT](LICENSE): use, fork and share it, as long as you keep the copyright notice crediting Michael Gomeh.
+
+The Rubik font keeps its own license.
