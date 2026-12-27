@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play lets a phone app read the call log, but not texts. Saving chats from notifications is left out too. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.READ_SMS" tools:node="remove"/>
+    <application>
+        <service android:name=".data.ChatListener" tools:node="remove"/>
+    </application>
+</manifest>

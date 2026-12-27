@@ -1,0 +1,20 @@
+# Phony privacy policy
+Last updated: [DATE]
+This policy covers Phony, a phone and contacts app for Android made by [DEVELOPER NAME]. Phony has no internet permission. It sends nothing to its developer or to anyone else, and it has no ads, no analytics and no accounts.
+## What Phony uses, and why
+* Contacts. Phony reads your contacts to show them, and changes them when you add, edit, merge or star someone. They stay in Android's contacts. If a contact belongs to an account such as Google, that account syncs the change, as it does with any contacts app.
+* Call log. While Phony is your phone app, it reads your call log to show recent calls, each person's calls and call stats. It changes the log when you mark missed calls as seen or clear calls. Phony keeps its own copy of the calls on your phone, because Android keeps only recent ones.
+* Phone. Phony places, answers and shows your calls, shows which SIM is used, and blocks numbers when you ask. It does not record calls.
+* Chats you import. If you export a chat from WhatsApp and choose Phony, Phony saves its messages on your phone and shows them on that person's page. This happens only when you do it. Phony also notes when you opened a WhatsApp chat or call from Phony.
+* Photos. Phony opens only the pictures you pick, or take, for a contact or a background.
+* Notifications. Phony shows notifications for incoming, current and missed calls.
+## Sharing
+Phony does not sell or share your data. When you choose to reach someone in another app, such as your messages, email, maps or chat app, Phony opens that app with the number or address it needs. When you share a contact, it goes to the app you pick. Those apps have their own privacy policies.
+## Keeping and deleting your data
+Everything Phony saves is stored in its private storage on your phone and is left out of Android's cloud backup. It stays there until you delete it. To delete it, open the menu and choose Delete saved history, clear Phony's storage in Android's settings, or uninstall Phony. After Delete saved history, Phony does not copy older calls from Android's call log again. Your contacts and Android's own call log belong to your phone, so they stay after you uninstall.
+## Permissions
+You can turn off any permission in Android's settings. The parts of Phony that need it stop working, and the rest keeps working. If you choose another phone app, Phony stops reading your call log.
+## Children
+Phony is not directed at children.
+## Changes and contact
+If this policy changes, the new version appears here with a new date. Questions: [CONTACT EMAIL].

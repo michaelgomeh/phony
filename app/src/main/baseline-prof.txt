@@ -1,0 +1,3 @@
+# Lets Android prepare Phony's own code right after installing, so it opens faster.
+HSPLapp/phony/**->**(**)**
+Lapp/phony/**;
